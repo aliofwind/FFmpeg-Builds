@@ -8,6 +8,7 @@ ffbuild_enabled() {
 }
 
 ffbuild_dockerbuild() {
+    sed -i 's/^LT_SYS_SYMBOL_USCORE$/:/' configure.ac
     ./autogen.sh
 
     local myconf=(
