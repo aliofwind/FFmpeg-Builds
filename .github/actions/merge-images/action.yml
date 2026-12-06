@@ -28,10 +28,10 @@ runs:
         set -eo pipefail
         shopt -s nullglob
         declare -A SRCS
-        for F in "$RUNNER_TEMP"/imgmerge/*/image; do
+        while IFS= read -r F; do
           REF="$(<"$F")"
           SRCS["${REF%:*}"]+=" ${REF}"
-        done
+        done < <(find "$RUNNER_TEMP/imgmerge" -type f -name image)
         for IMG in "${!SRCS[@]}"; do
           echo "Merging${SRCS[$IMG]} into ${IMG}:${TAG}"
           docker buildx imagetools create -t "${IMG}:${TAG}" ${SRCS[$IMG]}
