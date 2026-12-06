@@ -58,7 +58,7 @@ jobs:
       matrix:
         include:
           - runner: ubuntu-latest
-            tag_suffix: ''
+            arch: x86
     runs-on: ${{ matrix.runner }}
     env:
       ARCH: ${{ matrix.arch }}
