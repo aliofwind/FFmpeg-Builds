@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://aomedia.googlesource.com/aom"
-SCRIPT_COMMIT="95f420511f698ea201e8928464704dc30da4b568"
+SCRIPT_COMMIT="aac27b8f291ed449fac576bcce0ad0ca189be851"
 
 ffbuild_depends() {
     echo base

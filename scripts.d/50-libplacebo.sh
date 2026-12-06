@@ -1,11 +1,13 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://code.videolan.org/videolan/libplacebo.git"
-SCRIPT_COMMIT="22ee762e8e0890fc54068beb670310f0edce7263"
+SCRIPT_COMMIT="e608e5b799b6515af2689fddbbed66ffae7b724c"
 
 ffbuild_depends() {
     echo base
     echo vulkan
+    echo lcms2
+    echo xxhash
 }
 
 ffbuild_enabled() {
@@ -30,6 +32,8 @@ ffbuild_dockerbuild() {
         -Dvulkan-registry="$FFBUILD_PREFIX"/share/vulkan/registry/vk.xml
         -Dshaderc=enabled
         -Dglslang=disabled
+        -Dlcms=enabled
+        -Dxxhash=enabled
         -Ddemos=false
         -Dtests=false
         -Dbench=false

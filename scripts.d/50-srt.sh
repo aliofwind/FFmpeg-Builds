@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/Haivision/srt.git"
-SCRIPT_COMMIT="fcae57145c000a9e7b72aa777adb8f85c2463242"
+SCRIPT_COMMIT="23af65f7dafb0f65b80312b859f80aeece557924"
 
 ffbuild_depends() {
     echo base

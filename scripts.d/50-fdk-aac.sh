@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/mstorsjo/fdk-aac.git"
-SCRIPT_COMMIT="d8e6b1a3aa606c450241632b64b703f21ea31ce3"
+SCRIPT_COMMIT="ec82feb39662ac77e24ee9b324d5962e91bc79c5"
 
 ffbuild_enabled() {
     [[ $VARIANT == nonfree* ]] || return -1

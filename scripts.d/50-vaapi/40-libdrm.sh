@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/mesa/drm.git"
-SCRIPT_COMMIT="82f74e7a5a7403392e91352af00210ae26a81f19"
+SCRIPT_COMMIT="33fab8cbca7f7581e955a675597d14412702edc4"
 
 ffbuild_enabled() {
     [[ $TARGET != linux* ]] && return -1

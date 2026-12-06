@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/google/snappy.git"
-SCRIPT_COMMIT="747488a9f3d0daf9b639b6704d7188fba48af179"
+SCRIPT_COMMIT="946606459314e55d029c85f9a8c46f8809467f0f"
 
 ffbuild_enabled() {
     return 0

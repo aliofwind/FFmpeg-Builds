@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/AviSynth/AviSynthPlus.git"
-SCRIPT_COMMIT="de1d1fc0d69e6d308235491b24b8e9b26ac023ff"
+SCRIPT_COMMIT="5da089a5889a69ebacc25139c7718b4ab12f3cfb"
 
 ffbuild_enabled() {
     [[ $VARIANT == lgpl* ]] && return -1

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/pulseaudio/pulseaudio.git"
-SCRIPT_COMMIT="0cc36279ec993680bccad6b907ba15de97b55c4d"
+SCRIPT_COMMIT="819f2c06ccdc105739e1c714de968f2af1d3e205"
 
 ffbuild_depends() {
     echo base

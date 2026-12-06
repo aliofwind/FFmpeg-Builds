@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/v-novaltd/LCEVCdec.git"
-SCRIPT_COMMIT="a254bd474649e5dcd8182689ac414420bfe8d8c3"
+SCRIPT_COMMIT="e295d8438ba554bc541fb269baa9cbd567b626a8"
 
 ffbuild_enabled() {
     (( $(ffbuild_ffver) >= 800 )) || return -1

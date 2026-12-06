@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/harfbuzz/harfbuzz.git"
-SCRIPT_COMMIT="d8dabe2594596c656b54c3b0072f3aa3093f30a9"
+SCRIPT_COMMIT="8f1a4e0634a35182e5dd04401edcf57acf5eb12e"
 
 ffbuild_enabled() {
     return 0

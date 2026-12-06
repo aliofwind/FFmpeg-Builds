@@ -1,7 +1,7 @@
 #!/bin/bash
 
-SCRIPT_REPO="https://github.com/mm2/Little-CMS.git"
-SCRIPT_COMMIT="a5b898c7e3985550aab846a2abb4ae08904a857f"
+SCRIPT_REPO="https://gitlab.freedesktop.org/pixman/pixman.git"
+SCRIPT_COMMIT="b88b92e512a33a222e08352e87ff90a57d33c7b5"
 
 ffbuild_enabled() {
     return 0
@@ -12,10 +12,13 @@ ffbuild_dockerbuild() {
 
     local myconf=(
         --prefix="$FFBUILD_PREFIX"
-        -Ddefault_library=static
-        -Dutils=false
-        -Dfastfloat=true
-        -Dthreaded=true
+        --buildtype=release
+        --default-library=static
+        -Dgtk=disabled
+        -Dlibpng=disabled
+        -Dopenmp=disabled
+        -Dtests=disabled
+        -Ddemos=disabled
     )
 
     if [[ $TARGET == win* || $TARGET == linux* ]]; then
@@ -26,8 +29,6 @@ ffbuild_dockerbuild() {
         echo "Unknown target"
         return -1
     fi
-
-    export CFLAGS="$CFLAGS -fpermissive"
 
     meson setup "${myconf[@]}" ..
     ninja -j$(nproc)

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/KhronosGroup/SPIRV-Headers.git"
-SCRIPT_COMMIT="f0bf307f7c49d26484db596185cece53c37701fc"
+SCRIPT_COMMIT="5c6004e758e0c80185ef2cee93ae5c10fa342a5b"
 
 ffbuild_enabled() {
     (( $(ffbuild_ffver) > 404 )) || return -1

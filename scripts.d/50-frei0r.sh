@@ -1,12 +1,17 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/dyne/frei0r.git"
-SCRIPT_COMMIT="253addfd4bea3c90b0bf765589ca28ea18f3ddc0"
+SCRIPT_COMMIT="f09dad3aeb8160244febac49589e47a1513549d4"
 
 ffbuild_enabled() {
     [[ $VARIANT == lgpl* ]] && return -1
     (( $(ffbuild_ffver) >= 500 )) || return -1
     return 0
+}
+
+ffbuild_depends() {
+    echo base
+    echo x11
 }
 
 ffbuild_dockerfinal() {

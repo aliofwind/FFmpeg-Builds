@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/libsdl-org/SDL.git"
-SCRIPT_COMMIT="a2e7c76bda17c853ba93c7d2c9fdddf8a9d621d1"
+SCRIPT_COMMIT="fe30456e94e89ef2cab50172121bffb7f7f50830"
 SCRIPT_BRANCH="SDL2"
 
 ffbuild_depends() {
