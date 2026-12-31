@@ -44,6 +44,7 @@ ffbuild_dockerbuild() {
     sed -i -e 's/EGIB/bss/g' -e 's/naidnePF/bss/g' configure
 
     ./configure "${myconf[@]}"
+    sed -i 's/ -mavx$/ -mno-avx/' Makefile
     make -j$(nproc)
     make install DESTDIR="$FFBUILD_DESTDIR"
 }
