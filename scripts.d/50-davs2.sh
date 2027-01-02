@@ -1,7 +1,8 @@
 #!/bin/bash
 
-SCRIPT_REPO="https://github.com/saindriches/davs2.git"
-SCRIPT_COMMIT="ab855926d4fdc8b3acb33aafe3d3f47d93f32a58"
+SCRIPT_REPO="https://github.com/aliofwind/davs2.git"
+SCRIPT_COMMIT="ef2da13a4637b83036b383e8bc0bb7174022feaa"
+SCRIPT_BRANCH="10bit-fix"
 
 ffbuild_enabled() {
     [[ $VARIANT == lgpl* ]] && return -1
